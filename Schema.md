@@ -37,7 +37,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-*`album_id` references `album`
+* `album_id` references `album`
 * index on `album_id`
 
 ## `favorites`
