@@ -15,3 +15,28 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session, unique: true`
+
+## `photos`
+|**column name**|**data type**|**details**|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`poster_id`|integer|not null, indexed, foreign key|
+|`image`|**not sure about data type...** |not null |
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* `poster_id` references `users`
+* index on `user_id`
+
+## `favorites`
+|**column name**|**data type**|**details**|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed, foreign key|
+|`img_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* `user_id` references `users`
+* `img_id` references `photos`
+
