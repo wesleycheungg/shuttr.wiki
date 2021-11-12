@@ -1,3 +1,5 @@
+Shuttr, a Flickr clone, is a web application that allows users to upload and store photos/images. Other users will be able to view others photos and make comments, favorite or tags on them.
+
 ### **1. Hosting on Heroku (11/19/21)**
 
 ### **2. New account creation, login, and guest/demo login (11/20/21, 2 days)**
