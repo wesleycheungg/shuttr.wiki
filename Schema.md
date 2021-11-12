@@ -40,3 +40,15 @@
 * `user_id` references `users`
 * `img_id` references `photos`
 
+## `comments`
+|**column name**|**data type**|**details**|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`author_id`|integer|not null, indexed, foreign key|
+|`body`|string|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+*`author_id` references `users`
+*index on `author_id`
+
