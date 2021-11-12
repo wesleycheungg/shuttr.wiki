@@ -28,6 +28,18 @@
 * `poster_id` references `users`
 * index on `user_id`
 
+## `album`
+|**column name**|**data type**|**details**|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed, foreign key|
+|`album_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+*`album_id` references `album`
+* index on `album_id`
+
 ## `favorites`
 |**column name**|**data type**|**details**|
 |---|---|---|
