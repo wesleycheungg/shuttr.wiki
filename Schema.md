@@ -71,4 +71,6 @@
 
 * `author_id` references `users`
 * index on `author_id`
+* `img_id` references photos
+* index on `img_id`
 
