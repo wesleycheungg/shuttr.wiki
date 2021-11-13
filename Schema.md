@@ -21,14 +21,18 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
+|`album_id`|integer|indexed, foregin key|
 |`image_url`|string|not null |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
 * index on `user_id`
+* `album_id` references `users`
+* index on `user_id`
+* `album_id` doesn't necessarily need to be required because users can post photos without it being in an album. Users will have the option to add it to a album or not
 
-## `album`
+## `albums`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|integer|not null, primary key|
@@ -37,7 +41,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `album_id` references `album`
+* `user_id references `user`s
+* `album_id` references `albums`
 * index on `album_id`
 
 ## `favorites`
@@ -57,10 +62,11 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`author_id`|integer|not null, indexed, foreign key|
+|`img_id`|integer|not null, indexed, foregin key|
 |`body`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-*`author_id` references `users`
-*index on `author_id`
+* `author_id` references `users`
+* index on `author_id`
 
