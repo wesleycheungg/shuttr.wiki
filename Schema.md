@@ -20,12 +20,12 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|integer|not null, primary key|
-|`poster_id`|integer|not null, indexed, foreign key|
+|`user_id`|integer|not null, indexed, foreign key|
 |`image_url`|string|not null |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `poster_id` references `users`
+* `user_id` references `users`
 * index on `user_id`
 
 ## `album`
