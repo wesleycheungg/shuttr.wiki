@@ -1,1 +1,10 @@
-test
+```javascript
+{
+  entities:{
+    photos: {
+      1: {
+
+}
+}
+}
+}
