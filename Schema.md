@@ -31,6 +31,7 @@
 * `album_id` references `users`
 * index on `user_id`
 * `album_id` doesn't necessarily need to be required because users can post photos without it being in an album. Users will have the option to add it to a album or not
+* photo's belong to a album
 
 ## `albums`
 |**column name**|**data type**|**details**|
@@ -44,6 +45,7 @@
 * `user_id references `user`s
 * `album_id` references `albums`
 * index on `album_id`
+* albums has_many photos
 
 ## `favorites`
 |**column name**|**data type**|**details**|
