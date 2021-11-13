@@ -27,7 +27,7 @@ Shuttr, a Flickr clone, is a web application that allows users to upload and sto
   * There will be preselected tag filters that the user can select from a drop down menu
   * Users will also be able to type their own tags
 
-**### 7. Production README (12/1/21, 1 day)**
+### **7. Production README (12/1/21, 1 day)**
 
 ### **BONUS: Favorites (12/2/21, 1 day)**
   * Logged in users will be able to favorite/like a photo
