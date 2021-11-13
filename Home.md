@@ -8,7 +8,7 @@ Welcome to the shuttr wiki!
 
 [Sample State](https://github.com/wesleycheungg/shuttr/wiki/Sample-State)
 
-[Frontend Routes and Components] (https://github.com/wesleycheungg/shuttr/wiki/Frontend-Routes-and-Components)
+[Frontend Routes and Components](https://github.com/wesleycheungg/shuttr/wiki/Frontend-Routes-and-Components)
 
 [Backend Routes](https://github.com/wesleycheungg/shuttr/wiki/Backend-Routes)
 
