@@ -21,7 +21,7 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`poster_id`|integer|not null, indexed, foreign key|
-|`image`|**not sure about data type... (string? for img_url??)** |not null |
+|`image_url`|string|not null |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
