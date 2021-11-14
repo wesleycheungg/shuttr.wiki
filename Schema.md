@@ -22,7 +22,7 @@
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
 |`album_id`|integer|indexed, foregin key|
-|`image_url`|string|not null |
+|`img_url`|string|not null |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
