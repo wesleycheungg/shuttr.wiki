@@ -17,4 +17,4 @@
 * `GET /api/photos` - returns relevant photos (filtered by `data/params`)
 * `GET /api/photos/:id` - returns specific image
 * `POST /api/photos` - creates a image
-* `DELETE` /api/photos/:id` - delete an image
+* `DELETE /api/photos/:id` - delete an image
