@@ -12,3 +12,9 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
+
+### `photos`
+* `GET /api/photos` - returns relevant photos (filtered by `data/params`)
+* `GET /api/photos/:id` - returns specific image
+* `POST /api/photos` - creates a image
+* `DELETE` /api/photos/:id` - delete an image
