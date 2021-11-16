@@ -18,3 +18,9 @@
 * `GET /api/photos/:id` - returns specific image
 * `POST /api/photos` - creates a image
 * `DELETE /api/photos/:id` - delete an image
+
+### `albums`
+* `GET /api/albums` - returns index of all albums (filtered by `data/params`)
+* `GET /api/albums/:id` - returns specific albums
+* `POST /api/albums` - creates a albums
+* `DELETE /api/albums/:id` - delete an albums
