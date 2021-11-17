@@ -53,7 +53,7 @@
       1: {
         id: 1,
         author_id: 10,
-        img_id: 1,
+        photo_id: 1,
         tag_name: "nature"
       }
     },
