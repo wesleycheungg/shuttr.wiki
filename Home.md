@@ -1,5 +1,8 @@
 Welcome to the shuttr wiki!
 
+Shuttr is a photo sharing platform where users can upload photos for other users to see. Users can make comments, tags and favorite photos.
+
+
 # Shuttr Design Documents
 
 [MVP List](https://github.com/wesleycheungg/shuttr/wiki/MVP-List)
