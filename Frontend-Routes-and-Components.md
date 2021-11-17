@@ -14,7 +14,7 @@
 `/users/:userId`
 * `ProfileComponent`
 * `PhotoIndex`
-* `PhotoIndexItem`
+  * `PhotoIndexItem`
 
 `/photos/new`
 * `PhotoForm?`
