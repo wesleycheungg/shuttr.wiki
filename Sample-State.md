@@ -12,7 +12,7 @@
         id: 2, 
         user_id: 10, 
         img_url: "www.example2.com", 
-        album_id: 6
+        album_id: 2
       },
       3: { 
         id: 3, 
@@ -24,11 +24,21 @@
     users: {
       10: {
         id: 10,
-        username: "wesley_cheung"
+        username: "wesley_cheung",
+        email: "wcheung@gmail.com"
       },
       30: {
         id: 30,
-        username: "wcheungg"
+        username: "wcheungg",
+        email: "weeeeeeeeez@gmail.com"
+      }
+    },
+    albums: {
+      2: {
+        id: 2,
+        user_id: 10,
+        title: "Yosemite 12/20/21",
+        description: "I love the snow!"
       }
     },
     comments: {
