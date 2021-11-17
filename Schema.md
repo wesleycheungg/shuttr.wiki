@@ -38,7 +38,6 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
-|`album_id`|integer|not null, indexed, foreign key|
 |`title`|string|         |
 |`description`|string|         |
 |`created_at`|datetime|not null|
