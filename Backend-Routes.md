@@ -28,12 +28,12 @@
 ### `comments`
 * `GET /api/comments/:id` - returns comment
 * `POST /api/comments` - creates a comment
-* `PATCH /api/comments/:id - edit a comment
+* `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - delete a comment
 
 ### `tags`
 * `GET /api/tags/:id` - returns tag
 * `POST /api/tags` - creates a tag
-* `PATCH /api/tags/:id - edit a tag
+* `PATCH /api/tags/:id` - edit a tag
 * `DELETE /api/tags/:id` - delete a tag
 
