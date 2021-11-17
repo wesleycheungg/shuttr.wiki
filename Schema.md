@@ -52,40 +52,40 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|integer|not null, primary key|
-|`author_id`|integer|not null, indexed, foreign key|
-|`img_id`|integer|not null, indexed, foreign key|
+|`user_id`|integer|not null, indexed, foreign key|
+|`photo_id`|integer|not null, indexed, foreign key|
 |`body`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `author_id` references `users`
+* `user_id` references `users`
 * index on `author_id`
-* `img_id` references `photos`
+* `photo_id` references `photos`
 * index on `img_id`
 
 ## `tags`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|integer|not null, primary key|
-|`author_id`|integer|not null, indexed, foreign key|
-|`tag_name`|string||
+|`user_id`|integer|not null, indexed, foreign key|
+|`name`|string|.     |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `author_id` references `users`
-* index on `author_id` 
+* `user_id` references `users`
+* index on `user_id` 
 
-## `image_tags` joins table
+## `photo_tags` joins table
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|integer|not null, primary key|
-|`img_id`|integer|not null, indexed, foreign key|
+|`photo_id`|integer|not null, indexed, foreign key|
 |`tag_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* index on `img_id` and `tag_id`
-* `img_id` references `photos`
+* index on `photo_id` and `tag_id`
+* `photo_id` references `photos`
 * `tag_id` references `tags`
 
 ## `favorites`
@@ -93,10 +93,10 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
-|`img_id`|integer|not null, indexed, foreign key|
+|`photo_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
-* `img_id` references `photos`
-* index on [:user_id, :img_id], unique: true ~ this is because we do not want a user to be able to favorite the same image twice.
+* `photo_id` references `photos`
+* index on `[:user_id, :photo_id], unique: true` ~ this is because we do not want a user to be able to favorite the same photo twice.
