@@ -9,4 +9,4 @@
 
 `/feed`
 * `PhotoIndex`
-** `PhotoIndexItem`
+* `PhotoIndexItem`
