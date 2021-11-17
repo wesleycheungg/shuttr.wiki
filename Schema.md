@@ -43,7 +43,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `user_id references `user`s
+* `user_id` references `users`
 * `album_id` references `albums`
 * index on `album_id`
 * albums has_many `photos`
