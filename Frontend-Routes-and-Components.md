@@ -9,7 +9,7 @@
 
 `/feed`
 * `PhotoIndex`
-* `PhotoIndexItem`
+  * `PhotoIndexItem`
 
 `/users/:userId`
 * `ProfileComponent`
