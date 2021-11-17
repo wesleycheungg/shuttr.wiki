@@ -28,3 +28,9 @@
 `/albums/:albumId`
 * `AlbumShow`
 
+`/comments/new`
+* `CommentForm`
+
+`/tags/new`
+* `TagForm`
+
