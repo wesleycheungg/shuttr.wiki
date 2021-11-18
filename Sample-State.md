@@ -24,8 +24,7 @@
     users: {
       10: {
         id: 10,
-        username: "wesley_cheung",
-        email: "wcheung@gmail.com"
+        username: "wesley_cheung"
       },
       30: {
         id: 30,
