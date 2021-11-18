@@ -42,6 +42,7 @@
         userId: 10,
         title: "Yosemite 12/20/21",
         description: "I love the snow!"
+        photoIds: [1, 2]
       }
     },
     comments: {
