@@ -6,12 +6,15 @@
         id: 1, 
         userId: 10, 
         imgUrl: "www.example.com", 
+        commentIds: [1, 2]
+        tagIds : [1, 2]
         albumId: 2
       },
       2: { 
         id: 2, 
         userId: 10, 
         imgUrl: "www.example2.com", 
+        tagIds: [2]
         albumId: 2
       },
       3: { 
@@ -47,15 +50,33 @@
         userId: 30,
         photoId: 1,
         body: "wow what a beautiful photo!"
+      },
+      2: {
+        id: 2,
+        userId: 10,
+        photoId: 1,
+        body: "yeah isn't Yosemite awesome!???"
       }
     },
     tags: {
       1: {
         id: 1,
         userId: 10,
-        photoId: 1,
-        name: "nature"
-      }
+        photoIds: [1, 2]
+        name: "nature",
+      },
+      2: {
+        id: 2,
+        userId: 10,
+        photoIds: [1]
+        name: "landscape",
+      },
+      3: {
+        id: 3,
+        userId: 30,
+        photoIds: [2]
+        name: "trees",
+      },
     },
     ui: {
       loading: true/false,
