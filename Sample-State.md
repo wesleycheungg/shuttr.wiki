@@ -6,15 +6,15 @@
         id: 1, 
         userId: 10, 
         imgUrl: "www.example.com", 
-        commentIds: [1, 2]
-        tagIds : [1, 2]
+        commentIds: [1, 2],
+        tagIds: [1, 2],
         albumId: 2
       },
       2: { 
         id: 2, 
         userId: 10, 
         imgUrl: "www.example2.com", 
-        tagIds: [2]
+        tagIds: [2],
         albumId: 2
       },
       3: { 
@@ -41,7 +41,7 @@
         id: 2,
         userId: 10,
         title: "Yosemite 12/20/21",
-        description: "I love the snow!"
+        description: "I love the snow!",
         photoIds: [1, 2]
       }
     },
