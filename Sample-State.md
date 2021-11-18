@@ -63,20 +63,20 @@
       1: {
         id: 1,
         userId: 10,
-        photoIds: [1, 2]
-        name: "nature",
+        photoIds: [1, 2],
+        name: "nature"
       },
       2: {
         id: 2,
         userId: 10,
-        photoIds: [1]
-        name: "landscape",
+        photoIds: [1],
+        name: "landscape"
       },
       3: {
         id: 3,
         userId: 30,
-        photoIds: [2]
-        name: "trees",
+        photoIds: [2],
+        name: "trees"
       },
     },
     ui: {
