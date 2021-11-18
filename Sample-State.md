@@ -24,7 +24,8 @@
     users: {
       10: {
         id: 10,
-        username: "wesley_cheung"
+        username: "wesley_cheung",
+        full_name: "Wesley Cheung"
       },
       30: {
         id: 30,
