@@ -21,7 +21,7 @@
 * `DELETE /api/photos/:id` - delete a image
 
 ### `albums`
-* `GET /api/users/:user_id/albums
+* `GET /api/users/:user_id/albums` - returns specific users albums
 * `GET /api/albums/:id` - returns specific album
 * `POST /api/albums` - creates a album
 * `DELETE /api/albums/:id` - delete a album
