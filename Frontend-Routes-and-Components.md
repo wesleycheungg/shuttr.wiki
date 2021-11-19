@@ -12,6 +12,7 @@
   * `PhotoIndexItem`
 
 `/users/:userId`
+* `NavBar`
 * `ProfileComponent`
 * `PhotoIndex`
   * `PhotoIndexItem`
@@ -20,6 +21,7 @@
 * `PhotoForm?`
 
 `/photos/:photoId`
+* `NavBar`
 * `PhotoShow`
 
 `/albums/new`
@@ -27,10 +29,4 @@
 
 `/albums/:albumId`
 * `AlbumShow`
-
-`/comments/new`
-* `CommentForm`
-
-`/tags/new`
-* `TagForm`
 
