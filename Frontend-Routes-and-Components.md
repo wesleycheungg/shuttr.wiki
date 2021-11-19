@@ -11,11 +11,6 @@
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `SessionSignUpForm`
 
-`/feed` same as `/`?
-* `NavBar` - includes image, log in, sign up, upload photo buttons
-* `PhotoIndex`
-  * `PhotoIndexItem`
-
 `/users/:userId`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `ProfileComponent`
