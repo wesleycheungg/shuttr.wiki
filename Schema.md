@@ -15,6 +15,10 @@
 * index on `username, unique: true`
 * index on `full_name, unique: true`
 * index on `session, unique: true`
+* `has_many photos`
+* `has_many albums`
+* `has_many comments` (not sure if need this)
+* `has_many tags` (not sure if need this)
 
 ## `photos`
 |**column name**|**data type**|**details**|
@@ -31,7 +35,9 @@
 * `album_id` references `users`
 * index on `user_id`
 * `album_id` doesn't necessarily need to be required because users can post photos without it being in an album. Users will have the option to add it to a album or not
-* a photo belongs to a album
+* `belongs_to user`
+* `has_many comments`
+* `has_many tags`
 
 ## `albums`
 |**column name**|**data type**|**details**|
@@ -46,6 +52,7 @@
 * `user_id` references `users` 
 * index on `album_id`
 * albums has_many `photos`
+* `belongs_to user`
 
 ## `comments`
 |**column name**|**data type**|**details**|
@@ -61,6 +68,7 @@
 * index on `author_id`
 * `photo_id` references `photos`
 * index on `img_id`
+* `belongs_to user`
 
 ## `tags`
 |**column name**|**data type**|**details**|
@@ -73,6 +81,7 @@
 
 * `user_id` references `users`
 * index on `user_id` 
+* `belongs_to user`
 
 ## `photo_tags` joins table
 |**column name**|**data type**|**details**|
@@ -98,4 +107,6 @@
 
 * `user_id` references `users`
 * `photo_id` references `photos`
-* index on `[:user_id, :photo_id], unique: true` ~ this is because we do not want a user to be able to favorite the same photo twice.
+* index on `[:user_id, :photo_id], unique: true` ~ this is because we do not want a user to be able to favorite
+ the same photo twice.
+* `belongs_to user`
