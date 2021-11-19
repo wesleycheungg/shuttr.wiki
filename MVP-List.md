@@ -10,7 +10,6 @@ Shuttr, a Flickr clone, is a web application that allows users to upload and sto
 ### **3. Photos (11/22/21, 2 days)**
   * Logged in users can upload photos
   * Users will be able to view a list of photos
-  * Logged in users can favorite a photo
 
 ### **4. Albums (11/24/21, 3 days)**
   * Logged in users can create albums
