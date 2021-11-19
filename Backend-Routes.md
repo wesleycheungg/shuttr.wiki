@@ -7,6 +7,7 @@
 
 ### `users`
 * `GET /api/users` - returns the user information of displayed photos
+* `GET /api/users/id` - returns individual user
 * `POST /api/users` - sign up
 
 ### `session`
