@@ -1,6 +1,7 @@
 `/`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `PhotosIndex`
+  * `PhotoIndexItem`
 
 `/login`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
@@ -10,7 +11,7 @@
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `SessionForm`
 
-`/feed`
+`/feed` same as `/`?
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `PhotoIndex`
   * `PhotoIndexItem`
@@ -25,12 +26,13 @@
 
 `/photos/new`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `PhotoForm?`
+* `AWS`
 
 `/photos/:photoId`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `NavBar`
 * `PhotoShow`
+* `Comments`
+* `Tags`
 
 `/albums/new`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
