@@ -32,6 +32,5 @@
 
 ### `tags`
 * `POST /api/tags` - creates a tag
-* `PATCH /api/tags/:id` - edit a tag
 * `DELETE /api/tags/:id` - delete a tag
 
