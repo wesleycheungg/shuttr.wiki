@@ -50,7 +50,7 @@
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users` 
-* `albums has_many photos`
+* `has_many photos`
 * `belongs_to user`
 
 ## `comments`
