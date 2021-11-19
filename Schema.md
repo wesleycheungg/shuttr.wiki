@@ -17,8 +17,7 @@
 * index on `session, unique: true`
 * `has_many photos`
 * `has_many albums`
-* `has_many comments` (not sure if need this)
-* `has_many tags` (not sure if need this)
+* `has_many tags`
 
 ## `photos`
 |**column name**|**data type**|**details**|
