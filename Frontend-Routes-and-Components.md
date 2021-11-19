@@ -5,11 +5,11 @@
 
 `/login`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `SessionForm`
+* `SessionLoginForm`
 
 `/signup`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `SessionForm`
+* `SessionSignUpForm`
 
 `/feed` same as `/`?
 * `NavBar` - includes image, log in, sign up, upload photo buttons
