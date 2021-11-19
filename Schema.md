@@ -67,6 +67,7 @@
 * `photo_id` references `photos`
 * index on `img_id`
 * `belongs_to user`
+* `belongs_to photo`
 
 ## `tags`
 |**column name**|**data type**|**details**|
@@ -80,6 +81,7 @@
 * `user_id` references `users`
 * index on `user_id` 
 * `belongs_to user`
+* `belongs_to photo`
 
 ## `photo_tags` joins table
 |**column name**|**data type**|**details**|
@@ -93,6 +95,8 @@
 * index on `photo_id` and `tag_id`
 * `photo_id` references `photos`
 * `tag_id` references `tags`
+* `belongs_to photo`
+* `belongs_to tag`
 
 ## `favorites`
 |**column name**|**data type**|**details**|
