@@ -20,8 +20,7 @@
   * `PhotoIndexItem`
 
 `/photos/new`
-* `NavBar` - includes image, log in, sign up, upload photo buttons (not sure if need)
-* `AWS`
+* `UploadPhoto`
 
 `/photos/:photoId`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
