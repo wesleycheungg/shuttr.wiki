@@ -34,5 +34,7 @@
 
 `/albums/:albumId` - (goal: page that shows all albums of a specific user)
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `AlbumShow` ? 
+* `AlbumComponent`
+  * `AlbumHeader`
+  * `AlbumPhotos`
 
