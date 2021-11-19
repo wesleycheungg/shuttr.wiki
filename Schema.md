@@ -112,3 +112,4 @@
 * index on `[:user_id, :photo_id], unique: true` ~ this is because we do not want a user to be able to favorite
  the same photo twice.
 * `belongs_to user`
+* `belongs_to photo`
