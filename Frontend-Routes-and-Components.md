@@ -20,12 +20,12 @@
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `ProfileComponent`
 * `ProfileHeader`
-* `ProfileNavBar`
+* `ProfileNavBar` - includes photo stream (PhotoIndex default) and albums buttons
 * `PhotoIndex`
   * `PhotoIndexItem`
 
 `/photos/new`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes image, log in, sign up, upload photo buttons (not sure if need)
 * `AWS`
 
 `/photos/:photoId`
@@ -35,10 +35,10 @@
 * `TagsShow`
 
 `/albums/new`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes image, log in, sign up, upload photo buttons (not sure if need)
 * `AlbumForm`
 
 `/albums/:albumId`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `AlbumShow`
+* `AlbumShow` ? or `PhotoShow`
 
