@@ -38,7 +38,7 @@
 * `NavBar` - includes image, log in, sign up, upload photo buttons (not sure if need)
 * `AlbumForm`
 
-`/albums/:albumId`
+`/albums/:albumId` - (goal: page that shows all albums of a specific user)
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `AlbumShow` ? or `PhotoShow`
+* `AlbumShow` ? 
 
