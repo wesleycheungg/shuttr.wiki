@@ -12,8 +12,10 @@
   * `PhotoIndexItem`
 
 `/users/:userId`
-* `NavBar`
+* `NavBar` - includes image, log in, sign up, upload photo buttons
 * `ProfileComponent`
+* `ProfileHeader`
+* `ProfileNavBar`
 * `PhotoIndex`
   * `PhotoIndexItem`
 
