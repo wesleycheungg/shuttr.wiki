@@ -31,8 +31,8 @@
 `/photos/:photoId`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `PhotoShow`
-* `Comments`
-* `Tags`
+* `CommentsShow`
+* `TagsShow`
 
 `/albums/new`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
