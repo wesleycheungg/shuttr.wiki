@@ -1,6 +1,6 @@
 Welcome to the shuttr wiki!
 
-[Live Link](www.example.com)
+[Live Link](https://shuttr-1.herokuapp.com/#/)
 
 Shuttr is a photo sharing platform where users can upload photos for other users to see. Users can make comments, tags and favorite photos.
 
