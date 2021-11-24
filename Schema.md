@@ -32,7 +32,7 @@
 
 * `user_id` references `users`
 * index on `user_id`
-* `album_id` references `users`
+* `album_id` references `album`
 * index on `user_id`
 * `album_id` doesn't necessarily need to be required because users can post photos without it being in an album. Users will have the option to add it to a album or not
 * `belongs_to user`
