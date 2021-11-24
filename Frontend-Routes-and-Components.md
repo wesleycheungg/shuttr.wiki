@@ -4,11 +4,11 @@
 
 `/login`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `SessionLoginForm`
+* `SessionForm`
 
 `/signup`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `SessionSignUpForm`
+* `SessionForm`
 
 `/users/:userId`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
