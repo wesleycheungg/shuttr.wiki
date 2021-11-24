@@ -1,7 +1,6 @@
 `/`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
-* `PhotosIndex`
-  * `PhotoIndexItem`
+* `Splash`
 
 `/login`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
