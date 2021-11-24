@@ -2,6 +2,10 @@
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `Splash`
 
+`/feed`
+* `PhotoIndex`
+  * `PhotoIndexItem`
+
 `/login`
 * `NavBar` - includes image, log in, sign up, upload photo buttons
 * `SessionForm`
