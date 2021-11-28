@@ -1,5 +1,5 @@
 `/`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes log in, sign up, demo login buttons (when NOT logged in) / includes upload and logout buttons (when logged in)
 * `Splash`
 
 `/feed`
@@ -7,11 +7,11 @@
   * `PhotoIndexItem`
 
 `/login`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes log in, sign up, demo login buttons
 * `SessionForm`
 
 `/signup`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes log in, sign up, demo login buttons
 * `SessionForm`
 
 `/users/:userId`
