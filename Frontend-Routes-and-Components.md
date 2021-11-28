@@ -2,7 +2,7 @@
 * `NavBar` - includes log in, sign up, demo login buttons (when NOT logged in) / includes upload and logout buttons (when logged in)
 * `Splash`
 
-`/feed`
+`/` when logged in
 * `PhotoIndex`
   * `PhotoIndexItem`
 
