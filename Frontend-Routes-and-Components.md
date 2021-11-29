@@ -15,7 +15,7 @@
 * `SessionForm`
 
 `/users/:userId`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes logo, log in, sign up, upload photo buttons
 * `ProfileComponent`
   * `ProfileHeader`
   * `ProfileNavBar` - includes photo stream (PhotoIndex default) and albums buttons
@@ -26,7 +26,7 @@
 * `UploadPhoto` - just a button AWS
 
 `/photos/:photoId`
-* `NavBar` - includes image, log in, sign up, upload photo buttons
+* `NavBar` - includes logo, upload photo and logout buttons (when logged in)
 * `PhotoShow`
 * `CommentsShow`
 * `TagsShow`
