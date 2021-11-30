@@ -22,8 +22,8 @@
 * `PhotoIndex`
   * `PhotoIndexItem`
 
-`/photos/new`
-* `UploadPhoto` - just a button AWS
+`/new`
+* `CreatePhoto` - just a button AWS
 
 `/photos/:photoId`
 * `NavBar` - includes logo, upload photo and logout buttons (when logged in)
