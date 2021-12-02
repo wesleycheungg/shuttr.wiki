@@ -64,9 +64,9 @@
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
-* index on `author_id`
+* index on `user_id`
 * `photo_id` references `photos`
-* index on `img_id`
+* index on `photo_id`
 * `belongs_to user`
 * `belongs_to photo`
 
